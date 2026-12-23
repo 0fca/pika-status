@@ -24,7 +24,7 @@ namespace PikaStatus
                 .UseStartup<Startup>()
                 .UseSockets()
                 .UseConfiguration(configuration)
-                .UseUrls($"http://status.cloud.localhost:{port}")
+                .UseUrls($"http://0.0.0.0:{port}")
                 .Build();
             host.Run();
         }
